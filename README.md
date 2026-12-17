@@ -4,7 +4,13 @@ A quiet, floating Pomodoro timer for macOS. There are no alarms and no system no
 
 ![Floating countdown](docs/screenshots/panel-dark.png)
 
-[中文说明](README.zh-CN.md)
+[中文说明](README.zh-CN.md) · [Download latest release](https://github.com/uu049/paraiba-pomodoro/releases/latest)
+
+## Download
+
+**Prebuilt installer:** [Paraiba v1.1](https://github.com/uu049/paraiba-pomodoro/releases/latest) (Apple Silicon, macOS 14+). Unzip it and drag `Paraiba.app` into Applications.
+
+The app is ad-hoc signed, not notarized. If macOS blocks the first launch, right-click `Paraiba.app` → Open. The SHA-256 checksum is included in the release notes.
 
 ## Features
 

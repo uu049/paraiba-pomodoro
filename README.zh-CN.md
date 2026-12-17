@@ -4,7 +4,13 @@
 
 ![悬浮倒计时](docs/screenshots/panel-dark.png)
 
-[English README](README.md)
+[English README](README.md) · [下载最新安装包](https://github.com/uu049/paraiba-pomodoro/releases/latest)
+
+## 下载
+
+**已构建好的安装包：** [Paraiba v1.1](https://github.com/uu049/paraiba-pomodoro/releases/latest)（Apple Silicon，macOS 14+）。下载后解压，把 `Paraiba.app` 拖进「应用程序」即可。
+
+App 为本地 ad-hoc 签名、未公证；如果首次打开被 macOS 拦截，请右键 `Paraiba.app` → 打开。SHA-256 校验值在 Release 说明里。
 
 ## 特性
 
